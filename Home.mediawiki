@@ -1,7 +1,0 @@
-Welcome to the sugarGlider wiki!
-
-POS system with following goals:
-Strong Documentation
-Open
-Simple to customize
-support a plugin system
