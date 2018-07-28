@@ -1,6 +1,6 @@
 Welcome to the sugarGlider wiki!
 
-POS system with following goals:
+Project for learnin gwith following goals:
 * Strong Documentation
 * Open
 * Simple to customize
