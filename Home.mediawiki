@@ -1,6 +1,6 @@
 Welcome to the sugarGlider wiki!
 
-Project for learnin gwith following goals:
+Project for learning with following goals:
 * Strong Documentation
 * Open
 * Simple to customize
