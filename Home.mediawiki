@@ -7,3 +7,11 @@ Project for learning with following goals:
 * support a plugin system
 
 
+* users
+* roles
+* ticket line
+* ticket (layaway)
+* category
+* product
+* attribute
+* type of product
