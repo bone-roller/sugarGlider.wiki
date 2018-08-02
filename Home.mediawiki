@@ -7,11 +7,12 @@ Project for learning with following goals:
 * support a plugin system
 
 
-* users
-* roles
-* ticket line
-* ticket (layaway)
-* category
-* product
-* attribute
-* type of product
+* users the user accounts
+* roles the roles are the groups that apply permisions
+* ticket line: distinct item(s) added to a purchase
+* ticket: (layaway) the collection of items put together for a sale.
+* category The grioyping of items (department?)
+* product this is the prototype for the items.
+* property is the qualifier of an product
+* type of product: types of products inherit product qualities and add properties of their own.
+
